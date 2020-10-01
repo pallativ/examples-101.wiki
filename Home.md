@@ -1,2 +1,2 @@
 # Topics
-## Dependency Injection [a link](https://github.com/user/repo/blob/branch/other_file.md)
+## [a Dependency Injection](https://github.com/pallativ/examples-101/wiki/Dependency-Injection)
