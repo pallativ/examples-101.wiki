@@ -1,7 +1,7 @@
 **Dependency Injection **
 In ASP.NET - There are two ways we can use dependency injection in to a ASPX page.
 1. Constructor Dependency.
-``` 
+``` C#
         /// <summary>
         ///  Constructor Injection....
         /// </summary>
@@ -13,7 +13,8 @@ In ASP.NET - There are two ways we can use dependency injection in to a ASPX pag
 
 2. Using Dependency attributes.
 
-```  /// <summary>
+```C#
+  /// <summary>
         ///  Injecting Dependency using Dependency Attributes...
         /// </summary>
         [Dependency]
