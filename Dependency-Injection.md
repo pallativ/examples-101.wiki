@@ -21,3 +21,10 @@ In ASP.NET - There are two ways we can use dependency injection in to a ASPX pag
 ```
 
 But the preferred one using the first option.
+
+Add the following packages to unity in ASPX page
+
+``` xml
+<package id="Microsoft.AspNet.WebFormsDependencyInjection.Unity" version="1.0.0" targetFramework="net48" />
+<package id="Unity" version="5.11.7" targetFramework="net48" />
+```
