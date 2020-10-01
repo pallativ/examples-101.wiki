@@ -17,6 +17,7 @@ In ASP.NET - There are two ways we can use dependency injection in to a ASPX pag
         ///  Injecting Dependency using Dependency Attributes...
         /// </summary>
         [Dependency]
-        public IPersonService personService { get; set; }```
+        public IPersonService personService { get; set; }
+```
 
 But the preferred one using the first option.
